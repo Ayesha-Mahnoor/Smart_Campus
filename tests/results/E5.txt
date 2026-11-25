@@ -1,0 +1,39 @@
+============================================================
+  SMART CAMPUS OPERATIONS & EMERGENCY RESPONSE SYSTEM
+============================================================
+Planned maximum number of requests (10-5000; grows if exceeded):   Loaded 6 request(s) and 6 staff member(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Request ID to update: 1. Mark In Progress
+2. Put back to Assigned (on hold)
+3. Change priority
+4. Edit description
+Choice:   ! Assign staff first.
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Request ID to update: 1. Mark In Progress
+2. Put back to Assigned (on hold)
+3. Change priority
+4. Edit description
+Choice: New priority 1=Low .. 4=Critical:   ! Emergency requests must stay High or Critical.
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Saving data...
+  Saved requests.
+  Saved staff.
+Goodbye.

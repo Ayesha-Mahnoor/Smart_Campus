@@ -1,0 +1,75 @@
+============================================================
+  SMART CAMPUS OPERATIONS & EMERGENCY RESPONSE SYSTEM
+============================================================
+Planned maximum number of requests (10-5000; grows if exceeded):   Loaded 6 request(s) and 6 staff member(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Search ---
+1. By request ID
+2. By keyword
+3. By category + priority
+Choice: Request ID: ============================================================
+Request #1003   [High | Open]
+------------------------------------------------------------
+Category    : Security
+Description : Broken lock on server room door
+Location    : Block B, Ground Floor
+Requester   : Hassan Tariq (Admin Office), 0303-3456789
+Reported    : 15-11-2026
+Closed      : -
+Target SLA  : 4 hour(s)
+Est. cost   : PKR 4500.00
+Assigned to : Unassigned
+============================================================
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Search ---
+1. By request ID
+2. By keyword
+3. By category + priority
+Choice: Keyword: ID    Category        Priority  Status       Location            Description
+------------------------------------------------------------------------------------------
+1002  IT/Equipment    Medium    Assigned     Lab 4, Block C      Projector not turning on
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Search ---
+1. By request ID
+2. By keyword
+3. By category + priority
+Choice:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Priority 1=Low .. 4=Critical: ID    Category        Priority  Status       Location            Description
+------------------------------------------------------------------------------------------
+1001  Maintenance     Low       Assigned     Block A, 1st Floor  Leaking tap in washroom
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Saving data...
+  Saved requests.
+  Saved staff.
+Goodbye.

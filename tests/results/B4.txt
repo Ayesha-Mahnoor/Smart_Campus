@@ -1,0 +1,231 @@
+============================================================
+  SMART CAMPUS OPERATIONS & EMERGENCY RESPONSE SYSTEM
+============================================================
+Planned maximum number of requests (10-5000; grows if exceeded):   Staff file not found - loading default team.
+  Request file not found - starting with an empty record set.
+  Loaded 0 request(s) and 5 staff member(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1001) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1001 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1002) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1002 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1003) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1003 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1004) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1004 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1005) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1005 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1006) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1006 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1007) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1007 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1008) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1008 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1009) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1009 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1010) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1010 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1011) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1011 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1012) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1012 saved. Target response: 72 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: ID    Category        Priority  Status       Location            Description
+------------------------------------------------------------------------------------------
+1001  Maintenance     Low       Open         Room 1              Issue 1
+1002  Maintenance     Low       Open         Room 2              Issue 2
+1003  Maintenance     Low       Open         Room 3              Issue 3
+1004  Maintenance     Low       Open         Room 4              Issue 4
+1005  Maintenance     Low       Open         Room 5              Issue 5
+1006  Maintenance     Low       Open         Room 6              Issue 6
+1007  Maintenance     Low       Open         Room 7              Issue 7
+1008  Maintenance     Low       Open         Room 8              Issue 8
+1009  Maintenance     Low       Open         Room 9              Issue 9
+1010  Maintenance     Low       Open         Room 10             Issue 10
+1011  Maintenance     Low       Open         Room 11             Issue 11
+1012  Maintenance     Low       Open         Room 12             Issue 12
+12 request(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Saving data...
+  Saved requests.
+  Saved staff.
+Goodbye.

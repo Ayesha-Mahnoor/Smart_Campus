@@ -1,0 +1,33 @@
+============================================================
+  SMART CAMPUS OPERATIONS & EMERGENCY RESPONSE SYSTEM
+============================================================
+Planned maximum number of requests (10-5000; grows if exceeded):   Staff file not found - loading default team.
+  Request file not found - starting with an empty record set.
+  Loaded 0 request(s) and 5 staff member(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1001) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Low
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1001 saved. Target response: 1 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Saving data...
+  Saved requests.
+  Saved staff.
+Goodbye.

@@ -1,0 +1,130 @@
+============================================================
+  SMART CAMPUS OPERATIONS & EMERGENCY RESPONSE SYSTEM
+============================================================
+Planned maximum number of requests (10-5000; grows if exceeded):   Staff file not found - loading default team.
+  Request file not found - starting with an empty record set.
+  Loaded 0 request(s) and 5 staff member(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1001) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: Critical
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1001 saved. Target response: 1 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: ID    Category        Priority  Status       Location            Description
+------------------------------------------------------------------------------------------
+1001  Fire/Emergency  Critical  Open         Lab 2               Smoke in lab
+1 request(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Request ID to assign: 1. Auto-assign best Fire/Emergency staff
+2. Choose staff manually
+Choice: Request #1001 assigned to Tariq Mehmood.
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Request ID to update: 1. Mark In Progress
+2. Put back to Assigned (on hold)
+3. Change priority
+4. Edit description
+Choice: Status: In Progress.
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Request ID to close: ============================================================
+Request #1001   [Critical | In Progress]
+------------------------------------------------------------
+Category    : Fire/Emergency
+Description : Smoke in lab
+Location    : Lab 2
+Requester   : Omar Farooq (CS Dept), 0300-9876543
+Reported    : 25-11-2026
+Closed      : -
+Target SLA  : 1 hour(s)
+Est. cost   : PKR 30000.00
+Assigned to : Tariq Mehmood
+============================================================
+Close this request (y/n): Request #1001 closed.
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: ================================================================
+  SMART CAMPUS - OPERATIONS SUMMARY REPORT   (25-11-2026)
+================================================================
+
+1. Requests by category and status
+Category        Open         Assigned     In Progress  Closed       Total
+----------------------------------------------------------------
+Maintenance     0            0            0            0            0
+IT/Equipment    0            0            0            0            0
+Security        0            0            0            0            0
+Medical         0            0            0            0            0
+Fire/Emergency  0            0            0            1            1
+----------------------------------------------------------------
+Total           0            0            0            1            1
+
+2. Requests by priority
+   Critical  1
+   High      0
+   Medium    0
+   Low       0
+
+3. Key figures
+   Unresolved requests          : 0
+   Critical requests still open : 0
+   Resolution rate              : 100.00 %
+   Total estimated cost         : PKR 30000.00
+   Average cost per request     : PKR 30000.00
+
+4. Staff workload
+   Bilal Ahmed           Maintenance     0/3 active
+   Sana Iqbal            IT/Equipment    0/3 active
+   Kamran Shah           Security        0/3 active
+   Dr. Hina Malik        Medical         0/3 active
+   Tariq Mehmood         Fire/Emergency  0/3 active
+================================================================
+  Saved report to reports/summary_report.txt.
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Saving data...
+  Saved requests.
+  Saved staff.
+Goodbye.
