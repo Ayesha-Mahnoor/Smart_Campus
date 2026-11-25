@@ -1,0 +1,23 @@
+digraph G {
+  rankdir=TB; nodesep=0.35; ranksep=0.32;
+  node [fontname="Helvetica", fontsize=11, style=filled, fillcolor="#FFFFFF", color="#1F3A5F"];
+  edge [fontname="Helvetica", fontsize=10, color="#1F3A5F"];
+  start [label="START", shape=ellipse, fillcolor="#D9E7F5"];
+  cap   [label="Read planned capacity\n(validated, 10-5000)", shape=parallelogram];
+  alloc [label="Allocate request & staff arrays\n(new[])", shape=box];
+  load  [label="Load staff.txt / requests.txt\nSkip bad lines, reconcile staff load", shape=box];
+  menu  [label="Display menu\nRead choice (validated)", shape=parallelogram];
+  dec   [label="Choice?", shape=diamond, fillcolor="#FFF4D6"];
+  ops   [label="Execute operation:\n1 Add   2/3 View   4 Search   5 Update\n6 Close   7 Staff   8 Report   9 Save\n10 Assign   11 Concept demo", shape=box];
+  ex    [label="Choice = 0 ?", shape=diamond, fillcolor="#FFF4D6"];
+  save  [label="Save requests.txt & staff.txt", shape=box];
+  free  [label="Release memory (delete[])", shape=box];
+  end   [label="END", shape=ellipse, fillcolor="#D9E7F5"];
+  start->cap->alloc->load->menu->dec;
+  dec->ops [label="valid 1-11"];
+  dec->ex [label="0"];
+  ops->ex;
+  ex->menu [label="No"];
+  ex->save [label="Yes"];
+  save->free->end;
+}

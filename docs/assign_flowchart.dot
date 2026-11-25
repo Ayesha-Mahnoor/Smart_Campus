@@ -1,0 +1,16 @@
+digraph G {
+  rankdir=TB; nodesep=0.3; ranksep=0.3;
+  node [fontname="Helvetica", fontsize=11, style=filled, fillcolor="#FFFFFF", color="#1F3A5F"];
+  edge [fontname="Helvetica", fontsize=10, color="#1F3A5F"];
+  s [label="Assign staff: read request ID", shape=ellipse, fillcolor="#D9E7F5"];
+  f [label="Binary search (recursive)\nfor request", shape=box];
+  d1 [label="Found and\nnot closed/assigned?", shape=diamond, fillcolor="#FFF4D6"];
+  e1 [label="Show error", shape=box, fillcolor="#FBE3E3"];
+  p [label="Pick least-loaded specialist\nwith load < 3", shape=box];
+  d2 [label="Staff available?", shape=diamond, fillcolor="#FFF4D6"];
+  e2 [label="Report: no available staff", shape=box, fillcolor="#FBE3E3"];
+  a [label="Set request status = Assigned\nstaff.activeTasks++", shape=box];
+  z [label="Return to menu", shape=ellipse, fillcolor="#D9E7F5"];
+  s->f->d1; d1->e1 [label="No"]; d1->p [label="Yes"]; p->d2; d2->e2 [label="No"]; d2->a [label="Yes"];
+  e1->z; e2->z; a->z;
+}
