@@ -1,0 +1,36 @@
+================================================================
+  SMART CAMPUS - OPERATIONS SUMMARY REPORT   (25-11-2026)
+================================================================
+
+1. Requests by category and status
+Category        Open         Assigned     In Progress  Closed       Total
+----------------------------------------------------------------
+Maintenance     1            1            0            0            2
+IT/Equipment    0            1            0            0            1
+Security        1            0            1            0            2
+Medical         1            0            0            0            1
+Fire/Emergency  0            0            0            1            1
+----------------------------------------------------------------
+Total           3            2            1            1            7
+
+2. Requests by priority
+   Critical  2
+   High      2
+   Medium    2
+   Low       1
+
+3. Key figures
+   Unresolved requests          : 6
+   Critical requests still open : 1
+   Resolution rate              : 14.29 %
+   Total estimated cost         : PKR 72250.00
+   Average cost per request     : PKR 10321.43
+
+4. Staff workload
+   Bilal Ahmed           Maintenance     1/3 active
+   Sana Iqbal            IT/Equipment    1/3 active
+   Kamran Shah           Security        1/3 active
+   Dr. Hina Malik        Medical         0/3 active
+   Tariq Mehmood         Fire/Emergency  0/3 active
+   Usman Raza            Maintenance     0/3 active
+================================================================

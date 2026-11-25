@@ -1,0 +1,112 @@
+============================================================
+  SMART CAMPUS OPERATIONS & EMERGENCY RESPONSE SYSTEM
+============================================================
+Planned maximum number of requests (10-5000; grows if exceeded):   Loaded 6 request(s) and 6 staff member(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Report a New Request (ID 1007) ---
+Requester name: Requester phone: Department / block:   1. Maintenance
+  2. IT/Equipment
+  3. Security
+  4. Medical
+  5. Fire/Emergency
+Category (1-5): Describe the problem: Location (building/room): Suggested priority: High
+Priority 1=Low 2=Medium 3=High 4=Critical (0 = accept suggestion): Request #1007 saved. Target response: 4 hour(s).
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Request ID to assign: 1. Auto-assign best Security staff
+2. Choose staff manually
+Choice: Request #1007 assigned to Kamran Shah.
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Request ID to update: 1. Mark In Progress
+2. Put back to Assigned (on hold)
+3. Change priority
+4. Edit description
+Choice: Status: In Progress.
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: 
+--- Search ---
+1. By request ID
+2. By keyword
+3. By category + priority
+Choice: Keyword: ID    Category        Priority  Status       Location            Description
+------------------------------------------------------------------------------------------
+1007  Security        High      In Progress  Main Gate           Suspicious person near gate
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: ================================================================
+  SMART CAMPUS - OPERATIONS SUMMARY REPORT   (25-11-2026)
+================================================================
+
+1. Requests by category and status
+Category        Open         Assigned     In Progress  Closed       Total
+----------------------------------------------------------------
+Maintenance     1            1            0            0            2
+IT/Equipment    0            1            0            0            1
+Security        1            0            1            0            2
+Medical         1            0            0            0            1
+Fire/Emergency  0            0            0            1            1
+----------------------------------------------------------------
+Total           3            2            1            1            7
+
+2. Requests by priority
+   Critical  2
+   High      2
+   Medium    2
+   Low       1
+
+3. Key figures
+   Unresolved requests          : 6
+   Critical requests still open : 1
+   Resolution rate              : 14.29 %
+   Total estimated cost         : PKR 72250.00
+   Average cost per request     : PKR 10321.43
+
+4. Staff workload
+   Bilal Ahmed           Maintenance     1/3 active
+   Sana Iqbal            IT/Equipment    1/3 active
+   Kamran Shah           Security        1/3 active
+   Dr. Hina Malik        Medical         0/3 active
+   Tariq Mehmood         Fire/Emergency  0/3 active
+   Usman Raza            Maintenance     0/3 active
+================================================================
+  Saved report to reports/summary_report.txt.
+
+ 1. Report new request        6. Close request
+ 2. View all requests          7. Register / view staff
+ 3. View open by priority      8. Summary report
+ 4. Search requests            9. Save now
+ 5. Update request            10. Assign staff
+11. Concept demo (overloads, recursion)    0. Save and exit
+Select option: Saving data...
+  Saved requests.
+  Saved staff.
+Goodbye.
