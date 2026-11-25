@@ -1,0 +1,10 @@
+# build output
+campus
+campus.exe
+*.o
+*.exe
+# editor / OS files
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
