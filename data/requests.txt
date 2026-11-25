@@ -1,0 +1,7 @@
+# id|name|phone|department|category|priority|status|description|location|staffId|repD|repM|repY|clsD|clsM|clsY|cost
+1001|Ali Raza|0301-1234567|Computer Science|0|0|1|Leaking tap in washroom|Block A, 1st Floor|1|10|11|2026|0|0|0|5000.00
+1002|Maria Khan|0302-2345678|Electrical Engg|1|1|1|Projector not turning on|Lab 4, Block C|2|12|11|2026|0|0|0|10000.00
+1003|Hassan Tariq|0303-3456789|Admin Office|2|2|0|Broken lock on server room door|Block B, Ground Floor|0|15|11|2026|0|0|0|4500.00
+1004|Zainab Noor|0304-4567890|Library|4|3|3|Smoke from storage cupboard|Library Basement|0|16|11|2026|17|11|2026|30000.00
+1005|Imran Sheikh|0305-5678901|Cafeteria|3|3|0|Student fainted in cafeteria|Main Cafeteria|0|18|11|2026|0|0|0|12000.00
+1006|Ayesha Siddiqui|0306-6789012|Mechanical Engg|0|1|0|Broken window pane|Workshop 2|0|20|11|2026|0|0|0|6250.00
