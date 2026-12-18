@@ -1,0 +1,6 @@
+# Count only the C++ sources in GitHub's language bar
+tests/** linguist-vendored
+docs/** linguist-documentation
+Makefile linguist-vendored
+*.sh linguist-vendored
+*.dot linguist-documentation
